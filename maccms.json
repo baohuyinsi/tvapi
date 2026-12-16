@@ -27,7 +27,7 @@
       "name": "奥斯卡资源",
       "type": 1,
       "api": "http://aosikazy.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_api_1080zyku_com",
@@ -76,14 +76,14 @@
       "name": "牛牛资源",
       "type": 1,
       "api": "https://api.niuniuzy.me/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_api_okzyw_net",
       "name": "OK资源",
       "type": 1,
       "api": "https://api.okzyw.net/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_api_ukuapi_com",
@@ -104,7 +104,7 @@
       "name": "旺旺资源",
       "type": 1,
       "api": "https://api.wsyzy.net/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_api_wujinapi_cc",
@@ -188,14 +188,14 @@
       "name": "快车资源",
       "type": 1,
       "api": "https://caiji.kuaichezy.org/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_caiji_maotaizy_cc",
       "name": "茅台资源",
       "type": 1,
       "api": "https://caiji.maotaizy.cc/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_caiji_moduapi_cc",
@@ -237,7 +237,7 @@
       "name": "丫丫资源",
       "type": 1,
       "api": "https://cj.yayazy.net/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_ckzy_me",
@@ -356,7 +356,7 @@
       "name": "樱花资源",
       "type": 1,
       "api": "https://m3u8.apiyhzy.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_madouse_la",
@@ -377,7 +377,7 @@
       "name": "闪电资源",
       "type": 1,
       "api": "http://sdzyapi.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_shayuapi_com",
@@ -412,21 +412,21 @@
       "name": "索尼资源",
       "type": 1,
       "api": "https://suoniapi.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_tyyszy_com",
       "name": "天涯资源",
       "type": 1,
       "api": "http://tyyszy.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_tyyszyapi_com",
       "name": "天涯资源(API)",
       "type": 1,
       "api": "https://tyyszyapi.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_hongniuzy2_com",
@@ -475,14 +475,14 @@
       "name": "闪电资源(XSD)",
       "type": 1,
       "api": "https://xsd.sdzyapi.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_yayazy2_com",
       "name": "丫丫资源(2)",
       "type": 1,
       "api": "https://yayazy2.com/api.php/provide/vod",
-      "searchable": 0
+      "searchable": 1
     },
     {
       "key": "m_zuida_xyz",
