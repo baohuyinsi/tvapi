@@ -1,7 +1,7 @@
 {
   "format": "starscreen-sources",
   "version": 1,
-  "name": "星幕线路",
+  "name": "JUTV线路",
   "description": "手动导入的线路文件：第三方片源、DRPY 线路与电视直播源。应用本身不内置任何线路。",
   "exportedAt": "2026-12-25",
   "playSources": {
